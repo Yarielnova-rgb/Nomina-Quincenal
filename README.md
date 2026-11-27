@@ -46,6 +46,4 @@ Aplicación de escritorio desarrollada en **C# (.NET Windows Forms)** para calcu
 <img width="570" height="502" alt="image" src="https://github.com/user-attachments/assets/cc6bb59b-6ef0-4cd2-9ef9-88b05397fc08" />
 
 
-salida
 
-(pega aquí la captura con al menos tres empleados registrados y el resumen)
